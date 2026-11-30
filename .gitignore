@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+outputs/
+# large microscopy data is not committed
+data/*.tif
+data/*.jpg
+data/Fluo-N2DL-HeLa/
+!data/blobs.png
+!data/blobs.tif
